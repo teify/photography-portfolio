@@ -242,7 +242,7 @@
   
   .contact{
     padding-top: clamp(80px, 9vw, 128px);
-    padding-bottom: clamp(200px, 30vw, 420px);
+    padding-bottom: clamp(160px, 17.5vw, 250px);
     overflow: hidden;
     max-width: none;
   }
@@ -253,7 +253,7 @@
   .contact__row {
     position: relative;
     z-index: 1;
-    display: 1;
+    display: flex;
     justify-content: space-between;
     align-items: flex-end;
     gap: 24px;
@@ -269,11 +269,9 @@
   
   .contact__row .link-arrow{margin-bottom: 120px;}
   
-  .deco--waves {
-    left: 0;
-    bottom: 0;
-    width: 100%
-  }
+  .deco--waves-top {width: 34%; top: -6vw; left: 66%;}
+  .deco--waves-middle {width: 59.7%; top: 8.9vw; left: 40.3%;}
+  .deco--waves-bottom {width: 59.2%; top: 17.4vw; left: 0;}
   
   .footer{padding-top: 40px; padding-bottom: 32px;}
   .footer__top {
@@ -413,6 +411,18 @@
 <img class="deco deco--wave-middle" src="https://teify.github.io/photography-portfolio/squiggle%20main.svg" alt="" aria-hidden="true">
 
 <img class="deco deco--wave-bottom" src="https://teify.github.io/photography-portfolio/squiggle3.svg" alt="" aria-hidden="true">
+
+  <p class="section-label">03 / Contact</p>
+  <div class="contact__row">
+  <div>
+  <h2 class="heading contact__title">Let's<br><em>Connect.</em></h2>
+  <p class="contact__sub">Have a question, a collaboration in mind, or just want
+    to say hello? I'd love to hear from you.</p>
+    </div>
+<a href="contact.html" class="link-arrow">Get in touch 
+
+<img class="arrow" src="https://teify.github.io/photography-portfolio/arrow.svg" alt="" aria-hidden="true"></a>   
+    </div>  
 
   </section>
   
