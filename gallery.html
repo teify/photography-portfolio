@@ -245,7 +245,7 @@
   .footer__ig {display: inline-block; transition: opacity 0.3s;}
   
   .footer__ig:hover {opacity: 0.6;}
-  .footer__cols {display: flex; gap: clamp(48, 10vw, 175px); margin-right: 5%}
+  .footer__cols {display: flex; gap: clamp(48px, 10vw, 175px); margin-right: 5%;}
   
   .footer__cols h3 {
     font-size: clamp(15px, 1.4vw, 20px);
@@ -264,7 +264,7 @@
     transition: opacity 0.3s;
   }
   
-  .footer_cols a:hover {opacity: 0.6;}
+  .footer__cols a:hover {opacity: 0.6;}
   .footer__copy {font-size: 14px; padding-top: 20px;}
   
   @media (max-width: 900px) {
@@ -272,9 +272,9 @@
     .footer__top {flex-direction: column;}
   }
   @media (max-width: 520px) {
-    .nav__links(gap: 18px;)
+    .nav__links{gap: 18px;}
     .grid {columns: 1;}
-    .footer__top {flex-direction: column; gap: 32px;}
+    .footer__cols {flex-direction: column; gap: 32px;}
   }
   </style>
   </head>
