@@ -667,22 +667,22 @@ filterButtons.forEach(button => {
   button.addEventListener('click', () => {
     const filter = button.dataset.filter;
     
-    filterButtons.forEach(b => b.classlist.remove('is-active'));
+    filterButtons.forEach(b => b.classList.remove('is-active'));
     button.classList.add('is-active');
     
     photos.forEach(photo => {
       const show = filter === 'all' || photo.dataset.category === filter;
       photo.classList.toggle('is-hidden', !show);
       
-      document.querySelectorAll('.photo__like').forEach(heart => {
+     });
+    });
+    }); document.querySelectorAll('.photo__like').forEach(heart => {
       heart.addEventListener('click', () => {
       const liked = heart.getAttribute('aria-pressed') === 'true';
       heart.setAttribute('aria-pressed', string(!liked));
-      })
-      })
-    })
-  })
-})
+     
+  });
+});
     
     
   </script>  
