@@ -191,6 +191,8 @@
   }
   
   .photos {
+     position: relative;
+  z-index: 1;
     display: grid;
     grid-template-columns: 728fr 571fr;
     grid-template-rows: 1fr 1fr;
@@ -224,6 +226,11 @@
   width: 21.1%;
   top: min(62.6vw, 902px);
   left: min(0px, calc((1440px - 100vw) / 2));                        
+}
+  .deco--beyond-waves {
+  width: 19.7%;
+  top: 0;
+  right: min(0px, calc((1440px - 100vw) / 2));
 }
   .contact{
     padding-top: clamp(80px, 9vw, 128px);
@@ -315,6 +322,8 @@
     .deco--about-stem {width: 30%; top: 40px; left: 40%;}
     .deco--about-left{display: none;}
     
+    .deco--intro-waves, .deco--lens-flower, .deco--beyond-waves { display: none; }
+    
     .works__header {flex-direction: column; align-items: flex-start;}
     .works__grid {grid-template-columns: 1fr 1fr;}
     .work--low{margin-top: 120px;}
@@ -368,6 +377,8 @@
   <hr class="line">
   
   <section class="lens">
+  <img class="deco deco--beyond-waves" src="https://teify.github.io/photography-portfolio/wavesmall.svg" alt="" aria-hidden="true">
+<img class="deco deco--lens-flower" src="https://teify.github.io/photography-portfolio/flowered.svg" alt="" aria-hidden="true">
   <p class="section-label">03 / Personal Notes</p>
   <h2 class="heading lens_title">Beyond The Lens</h2>
   
