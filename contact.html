@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Teif Amra | Gallery</title>
+<meta name="description" content="Photo gallery by Teif amra where it showcases food, places, cafes, streets">
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Meow+Script&family=Onest:wght@100..900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #131313;
+  --text: #ffffff;
+  --soft: rgba(255,255,255,0.85);
+  --line: rgba(255,255,255,0.4);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Onest', Arial, sans-serif;
+  --pad: clamp(20px, 4.5vw, 64px);
+  }
+  
+  *,*::before, *::after { box-sizing: border-box; margin: 0; padding: 0;}
+  img {display: block; max-width: 100%;}
+  a {color: inherit; text-decoration: none;}
+  
+  body {
+  background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-weight: 100;
+    font-size: clamp(16px, 1.65vw, 24px);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  
+  main {overflow-x: clip;}
+  
+   .about, .works, .contact, .footer {
+    position: relative;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-left: var(--pad);
+    padding-right: var(--pad);
+  }
+  
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: clamp(13px, 1.4vw, 20px);
+    font-weight: 50;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .section-label::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+    margin-right: 4%;
+  }
+  
+  .heading {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(48px, 7.2vw, 104px);
+    line-height: 1;
+  }
+  
+  .link-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: clamp(13px, 1.4vw, 20px);
+    font-weight: 400;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+    transition: border-color 0.3s, gap 0.3s;
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+  }
+  .link-arrow:hover {border-color: var(--text); gap: 16px;}
+  
+  .link-arrow .arrow {width: 2.8em; height: auto; margin: -0.25em -1em -1.7em -0.6em;}
+  
+  .deco {
+  position: absolute;
+  pointer-events: none;
+    user-select: none;
+    height: auto;
+    z-index: 0;
+  }
+  .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: clamp(72px, 8.9vw, 128px);
+  padding: 0 var(--pad);
+  background: var(--bg);
+}
+.nav__logo img { width: clamp(64px, 7vw, 100px); }
+.nav__links { display: flex; gap: clamp(24px, 8vw, 120px); }
+.nav__links a {
+  font-size: clamp(13px, 1.4vw, 20px);
+  font-weight: 400;
+  text-transform: uppercase;
+  transition: opacity 0.3s;
+}
+.nav__links a:hover { opacity: 0.6; }
+
+</style>
+  </head>
+</html>
