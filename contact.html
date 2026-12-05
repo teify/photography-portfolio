@@ -119,6 +119,258 @@
 }
 .nav__links a:hover { opacity: 0.6; }
 
+  
+  .hello {
+    position: relative;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: clamp(40px, 5vw, 70px) var(--pad) 0;
+  }
+  
+  .hello .section-label {max-width: 1240px;}
+  .deco--contact-top{
+    width: 69.2%;
+    top: max(-12.1vw, -174px);
+    left: 52.8%
+  }
+  
+  .hello__title {
+  position: relative;
+  z-index: 1;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(64px, 10.4vw, 150px);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  margin: clamp(40px, 5vw, 70px) 0 clamp(28px, 3.5vw, 50px);
+}
+.hello__title em { font-style: italic; }
+.hello__sub {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+}
+  
+  .channels {
+    list-style: none;
+    max-width: calc(1440px - 2 * var(--pad));
+    margin: clamp(80px, 10vw, 150px) auto 0;
+    border-top: 1px solid var(--line);
+  } 
+  
+  .channels li {border-bottom: 1px solid var(--line);}
+  
+  channel {
+  display: grid;
+  grid-template-columns: 231fr 534fr 442fr 66px;   /* number | name | handle | arrow */
+  align-items: center;
+  min-height: clamp(130px, 18.5vw, 266px);
+}
+.channel__num {
+  font-size: clamp(18px, 2vw, 30px);
+  font-weight: 300;
+  letter-spacing: 0.08em;
+}
+.channel__name {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(44px, 7.6vw, 110px);
+  line-height: 1;
+}
+.channel__handle {
+  justify-self: start;
+  font-size: clamp(13px, 1.4vw, 22px);
+  font-weight: 400;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  transition: border-color 0.3s;
+}
+.channel__arrow {
+  width: clamp(32px, 4.6vw, 66px);
+  height: auto;
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2.4;
+  transition: transform 0.3s ease;
+}
+/* hover: the arrow nudges up-right and the underline brightens */
+.channel:hover .channel__arrow { transform: translate(6px, -6px); }
+.channel:hover .channel__handle { border-color: var(--text); }
+
+
+/* ---------- 7. Bottom line art ---------- */
+.contact-art {
+  position: relative;
+  height: clamp(200px, 34vw, 490px);
+  overflow: hidden;          /* trims the drawings at the footer, like Figma */
+}
+/* the bit of (100vw - 1440px) / 2 keeps them lined up with the page on wide screens */
+.deco--contact-flower {
+  width: min(24.7vw, 355px);
+  top: min(5.1vw, 73px);
+  left: calc(max(0px, (100vw - 1440px) / 2) + min(2.3vw, 33px));
+}
+.deco--contact-waves {
+  width: min(78vw, 1125px);
+  top: max(-18vw, -260px);
+  left: calc(max(0px, (100vw - 1440px) / 2) + min(21.9vw, 316px));
+}
+
+
+/* ---------- 10. Footer ---------- */
+.footer { padding-top: 40px; padding-bottom: 32px; }
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+  padding-bottom: clamp(60px, 8vw, 120px);
+  border-bottom: 1px solid var(--line);
+}
+.footer__logo { width: clamp(64px, 7vw, 100px); margin-bottom: 24px; }
+.footer__brand p { font-size: 13px; margin-bottom: 20px; }
+.footer__ig { display: inline-block; transition: opacity 0.3s; }
+.footer__ig:hover { opacity: 0.6; }
+
+.footer__cols { display: flex; gap: clamp(48px, 10vw, 175px); margin-right: 5%; }
+.footer__cols h3 {
+  font-size: clamp(15px, 1.4vw, 20px);
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  margin-bottom: 16px;
+}
+.footer__cols a {
+  display: block;
+  font-size: clamp(15px, 1.4vw, 20px);
+  font-weight: 300;
+  margin-bottom: 10px;
+  transition: opacity 0.3s;
+}
+.footer__cols a:hover { opacity: 0.6; }
+.footer__copy { font-size: 14px; padding-top: 20px; }
+
+media (max-width: 900px) {
+  .channel {
+    grid-template-columns: 70px 1fr auto;
+    grid-template-areas: "num name arrow" "num handle arrow";
+    row-gap: 10px;
+    padding: 28px 0;
+  }
+  .channel__num { grid-area: num; }
+  .channel__name { grid-area: name; }
+  .channel__handle { grid-area: handle; }
+  .channel__arrow { grid-area: arrow; }
+  .deco--contact-top { display: none; }
+  .footer__top { flex-direction: column; }
+}
+
+/* ---------- 12. Phone ---------- */
+@media (max-width: 520px) {
+  .nav__links { gap: 18px; }
+  .channel { grid-template-columns: 44px 1fr auto; }
+  .footer__cols { flex-direction: column; gap: 32px; }
+}
+  
 </style>
   </head>
+  <body>
+  <header class="nav">
+    <a href="index.html" class="nav__logo" aria-label="Home">
+      <img src="https://teify.github.io/photography-portfolio/TA.svg" alt="TA">
+    </a>
+    <nav class="nav__links">
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+<section class="hello">
+<img class="deco deco--contact-top" src="https://teify.github.io/photography-portfolio/squiggle%20main.svg" alt="" aria-hidden="true">
+    
+  <p class="section-label">Contact Me</p>
+   <h1 class="hello__title">Say <em>Hello</em><h1>
+    <p class="hello_-sub">Have a creative idea, collaboration, or just want to chat? 
+      II&rsquo;d love to hear from you.</p>
+     
+  <ul class="channels">
+  <li>
+  <a class="channel" href="mailto:amrateif@gmail.com">
+  <span class="channel__num">01 /</span>
+  <span class="channel__name">Email</span>
+   <span class="channel__handle">amrateif@gmail.com</span>
+    </a>
+    </li>
+    
+<li>
+     <a class="channel" href="https://instagram.com/tiffylately" target="_blank" rel="noopener">
+    <span class="channel__num">02 /</span>
+  <span class="channel__name">Instagram</span>
+    <span class="channel__handle">@tiffylately</span>
+    <svg class="channel__arrow" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34 L34 6 M12 6 H34 V28"/></svg>
+    </a>
+    </li>
+      <li>
+   <a class="channel" href="https://www.linkedin.com/in/teif-amra" target="_blank" rel="noopener">
+  <span class="channel__num">03 /</span>
+  <span class="channel__name">LinkedIn</span>
+  <span> class="channel__handle">www.linkedin.com/in/teif-amra</span>
+<svg class="channel__arrow" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34 L34 6 M12 6 H34 V28"/></svg>
+  </a>
+  </li>
+  </ul>
+ </section>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  </body>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 </html>
