@@ -216,24 +216,17 @@
   cursor: pointer;
   transition: transform 0.2s;
   }
-  .photo__heart-fill {
-  position: relative;
-  z-index: 2;
-  place-self: center;
-  width: 21px;
-  height: 19px;
-  opacity: 0;
-  transform: scale(0.6);
-  transition: opacity 0.2s, transform 0.2s;
-}
-  .photo__like:hover {transform: scale(1.12);}
-  .photo__heart {
-  position: relative;
-  z-index: 1;
-  width: 24px;
-  height: 24px;
-  }
   
+  
+  .photo__heart-fill {
+    position: relative;
+    z-index: 2;
+    place-self: center;   
+    height: 19px;
+    opacity: 0;
+    transform: scale(0.6);
+    transition: opacity 0.2s, transform 0.2s;
+  }
   
   .photo__like[aria-pressed="true"] .photo__heart-fill {opacity: 1; transform: scale(1);}
   
