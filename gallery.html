@@ -187,7 +187,7 @@
     transition: filter 0.5s ease;
   }
   
-  .photo:hover img {filter: brightness(1.08);}
+  .photo:hover > img {filter: brightness(1.08);}
   
   .photo figcaption {
     display: grid;
@@ -666,7 +666,6 @@ loading="lazy">
     });
   });
 
-  // ---- Hearts (separate from the filters) ----
   document.querySelectorAll('.photo__like').forEach(heart => {
     heart.addEventListener('click', () => {
       const liked = heart.getAttribute('aria-pressed') === 'true';
@@ -674,13 +673,6 @@ loading="lazy">
     });
   });
 </script>
-    
-    
-    
-    
-    
-    
-    
     
     </body>
 </html>
