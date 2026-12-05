@@ -147,14 +147,15 @@
     column-gap: clamp(32px, 7vw, 100px);
     align-items: start;
   }
-  
-  .me_photo img {
+  .intro_photo {
+  position: relative;
+  z-index: 1;
+}
+  .intro_photo img {
     width: 100%;
     aspect-ratio: 580 / 750;
     object-fit: cover;
-    
   }
-  .intro_text {position: relative; z-index: 1; padding-top: 0.3em;}
   
   .intro_title {
     font-family: var(--serif);
@@ -210,7 +211,7 @@
   }
   .deco--intro-waves {
   width: 24.6%;
-  top: max(-4vw, -58px);
+  top: max(2vw, -15px);
   left: min(0px, calc((1440px - 100vw) / 2));                         
 }
   .deco--intro-flower {
