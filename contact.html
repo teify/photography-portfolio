@@ -160,9 +160,9 @@
   
   .channels li {border-bottom: 1px solid var(--line);}
   
-  channel {
+  .channel {
   display: grid;
-  grid-template-columns: 231fr 534fr 442fr 66px;   /* number | name | handle | arrow */
+  grid-template-columns: 231fr 534fr 442fr 66px;
   align-items: center;
   min-height: clamp(130px, 18.5vw, 266px);
 }
@@ -193,18 +193,18 @@
   stroke-width: 2.4;
   transition: transform 0.3s ease;
 }
-/* hover: the arrow nudges up-right and the underline brightens */
+
 .channel:hover .channel__arrow { transform: translate(6px, -6px); }
 .channel:hover .channel__handle { border-color: var(--text); }
 
 
-/* ---------- 7. Bottom line art ---------- */
+
 .contact-art {
   position: relative;
   height: clamp(200px, 34vw, 490px);
-  overflow: hidden;          /* trims the drawings at the footer, like Figma */
+  overflow: hidden;        
 }
-/* the bit of (100vw - 1440px) / 2 keeps them lined up with the page on wide screens */
+
 .deco--contact-flower {
   width: min(24.7vw, 355px);
   top: min(5.1vw, 73px);
@@ -217,7 +217,7 @@
 }
 
 
-/* ---------- 10. Footer ---------- */
+
 .footer { padding-top: 40px; padding-bottom: 32px; }
 .footer__top {
   display: flex;
@@ -265,7 +265,7 @@ media (max-width: 900px) {
   .footer__top { flex-direction: column; }
 }
 
-/* ---------- 12. Phone ---------- */
+
 @media (max-width: 520px) {
   .nav__links { gap: 18px; }
   .channel { grid-template-columns: 44px 1fr auto; }
@@ -291,9 +291,9 @@ media (max-width: 900px) {
 <img class="deco deco--contact-top" src="https://teify.github.io/photography-portfolio/squiggle%20main.svg" alt="" aria-hidden="true">
     
   <p class="section-label">Contact Me</p>
-   <h1 class="hello__title">Say <em>Hello</em><h1>
+  <h1 class="hello__title">Say <em>Hello.</em></h1>
     <p class="hello_-sub">Have a creative idea, collaboration, or just want to chat? 
-      II&rsquo;d love to hear from you.</p>
+      I&rsquo;d love to hear from you.</p>
      
   <ul class="channels">
   <li>
@@ -301,6 +301,7 @@ media (max-width: 900px) {
   <span class="channel__num">01 /</span>
   <span class="channel__name">Email</span>
    <span class="channel__handle">amrateif@gmail.com</span>
+  <svg class="channel__arrow" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34 L34 6 M12 6 H34 V28"/></svg>
     </a>
     </li>
     
@@ -316,61 +317,44 @@ media (max-width: 900px) {
    <a class="channel" href="https://www.linkedin.com/in/teif-amra" target="_blank" rel="noopener">
   <span class="channel__num">03 /</span>
   <span class="channel__name">LinkedIn</span>
-  <span> class="channel__handle">www.linkedin.com/in/teif-amra</span>
+  <span class="channel__handle">www.linkedin.com/in/teif-amra</span>
 <svg class="channel__arrow" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34 L34 6 M12 6 H34 V28"/></svg>
   </a>
   </li>
   </ul>
+  
+  <div class="contact-art" aria-hidden="true">
+      <img class="deco deco--contact-flower" src="https://teify.github.io/photography-portfolio/flowerwithbuds.svg" alt="">
+      <img class="deco deco--contact-waves" src="https://teify.github.io/photography-portfolio/squiggle%20two.svg" alt="">
+    </div>
+
+  </main>
  </section>
   
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  </body>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+<footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="https://teify.github.io/photography-portfolio/TA.svg" alt="TA" class="footer__logo">
+        <p>Photos made with thought.</p>
+        <a href="https://instagram.com/tiffylately" class="footer__ig" aria-label="Instagram" target="_blank" rel="noopener">
+          <img src="https://teify.github.io/photography-portfolio/instaicon.svg" alt="" width="22" height="22">
+        </a>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h3>Explore</h3>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="index.html">Home</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <a href="mailto:amrateif@gmail.com">Email: amrateif@gmail.com</a>
+          <a href="https://instagram.com/tiffylately" target="_blank" rel="noopener">IG: @tiffylately</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  </body> 
 </html>
