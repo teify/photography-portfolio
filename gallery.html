@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Meow+Script&family=Onest:wght@100..900&display=swap" rel="stylesheet">
-
+  
 <style>
 :root {
   --bg: #131313;
@@ -242,7 +242,13 @@
   transform: scale(0.6);
   transition: opacity 0.2s, transform 0.2s;
 }
-
+/*
+Code copied from: https://claude.ai
+Author: Claude and edits by Teif Amra
+Name: Heart like buttons styles 
+Description: puts the filled and outline heart in the same place and doenst show the filled heart until someone likes it 
+Date retrieved: 04/12/2026
+*/
 .photo__like[aria-pressed="true"] .photo__heart-fill { opacity: 1; transform: scale(1); }
   .photo.is-hidden {display: none;}
   .footer {padding-top: 40px; padding-bottom: 32px;}
@@ -633,7 +639,13 @@
 
     
  <script>
-  // ---- Filters ----
+  /*
+Code copied from: [https://claude.ai]
+Author: [Teif amra edits working with Claude]
+Name: Gallery filter and like buttons
+Description: Shows only Food or Places photos when a filter is clicked, and toggles the heart
+Date retrieved: [03/12/2026]
+*/
   const filterButtons = document.querySelectorAll('.filters button');
   const photos = document.querySelectorAll('.photo');
 
@@ -651,7 +663,13 @@
     });
   });
 
-  document.querySelectorAll('.photo__like').forEach(heart => {
+ /*
+Code copied from: https://claude.ai
+Author: Claude and edits by Teif Amra
+Name: Heart toggle
+Description: When heart is clicked it switches between the true and false so css shows or hides the heart when its filled
+Date retrieved: 04/12/2026
+*/ document.querySelectorAll('.photo__like').forEach(heart => {
     heart.addEventListener('click', () => {
       const liked = heart.getAttribute('aria-pressed') === 'true';
       heart.setAttribute('aria-pressed', String(!liked));

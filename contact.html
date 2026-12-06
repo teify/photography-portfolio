@@ -11,7 +11,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Meow+Script&family=Onest:wght@100..900&display=swap" rel="stylesheet">
-
+<!--
+Code copied from: [https://claude.ai]
+Author: [Teif amra edits working with Claude]
+Name: Anthing to do with the illustrations positioning or making them overlap pictures
+Description: sizing, placing and positioning the illustrations which were a pain despite the help with claude there is so many peices of them so im leaving this at the top here: [04/12/2026] -->
 <style>
 :root {
   --bg: #131313;
@@ -148,13 +152,20 @@
   letter-spacing: -0.01em;
   margin: clamp(40px, 5vw, 70px) 0 clamp(28px, 3.5vw, 50px);
 }
+
 .hello__title em { font-style: italic; }
 .hello__sub {
   position: relative;
   z-index: 1;
   max-width: 680px;
 }
-  
+/*
+Code generated with: Claude (Anthropic), https://claude.ai
+Author: Claude, with edits by Teif Amra
+Name: Contact list rows
+Description: Lays out the Email, Instagram and LinkedIn rows as a grid (number, name, handle, arrow) with thin lines between them need help because everything kept moving or mixing especially with the illustrations and animations
+Date retrieved: December 5, 2026
+*/
   .channels {
     list-style: none;
     max-width: calc(1440px - 2 * var(--pad));
@@ -189,6 +200,13 @@
   border-bottom: 1px solid var(--line);
   transition: border-color 0.3s;
 }
+/*
+Code generated with: Claude (Anthropic), https://claude.ai
+Author: Claude, with edits by Teif Amra
+Name: hover animations with the arrow 
+Description: hover animations that arrow does along with the link when u hover for all of them and more this down below
+Date retrieved: December 5, 2026
+*/
 .channel__arrow {
   width: clamp(32px, 4.6vw, 66px);
   height: auto;
