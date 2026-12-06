@@ -103,12 +103,15 @@
   }
 
  .nav {
+   position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
     display: flex;
     justify-content: space-between;
     align-items: center;
     height: clamp(72px, 8.9vw, 128px);
     padding: 0 var(--pad);
-    background: var(--bg);
   }
   
   .nav__logo img {width: clamp(64px, 7vw, 100px);}

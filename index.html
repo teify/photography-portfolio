@@ -99,12 +99,15 @@
   }
   
   .nav {
+    position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
     display: flex;
     justify-content: space-between;
     align-items: center;
     height: clamp(72px, 8.9vw, 128px);
     padding: 0 var(--pad);
-    background: var(--bg);
   }
   
   .nav__logo img {width: clamp(64px, 7vw, 100px);}
@@ -438,7 +441,7 @@
   <div>
   <h2 class="heading contact__title">Let's<br><em>Connect.</em></h2>
   <p class="contact__sub">Have a question, a collaboration in mind, or just want
-    to say hello? I'd love to hear from you.</p>
+    to say hello?<br>I'd love to hear from you.</p>
     </div>
 <a href="contact.html" class="link-arrow">Get in touch 
 
